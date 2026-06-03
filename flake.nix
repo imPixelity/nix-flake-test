@@ -14,10 +14,14 @@
         packages = with pkgs; [
           go
           gopls
+          gotools
+          golangci-lint
+          delve
+          git
         ];
 
         shellHook = ''
-          echo "Using $(go version)"
+          echo "Go version: $(go version)"
         '';
       };
     };
